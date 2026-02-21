@@ -1,0 +1,20 @@
+{
+  "name": "pulsemtc-backend",
+  "version": "1.0.0",
+  "description": "Mobility OS for PulseMTC using CSV database",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js"
+  },
+  "dependencies": {
+    "csv-parser": "^3.0.0",
+    "dotenv": "^16.6.1",
+    "express": "^4.22.1",
+    "fast-csv": "^4.3.6",
+    "socket.io": "^4.7.4"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.3"
+  }
+}

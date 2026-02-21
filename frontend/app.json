@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "PulseMTC",
+    "slug": "pulse-mtc",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.pulsemtc.app",
+      "infoPlist": {
+        "NFCReaderUsageDescription": "Allow PulseMTC to use NFC to activate transit cards."
+      }
+    },
+    "android": {
+      "package": "com.pulsemtc.app",
+      "permissions": [
+        "NFC",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION"
+      ]
+    },
+    "plugins": [
+      [
+        "react-native-nfc-manager",
+        {
+          "nfcPermission": "Allow PulseMTC to use NFC to activate transit cards."
+        }
+      ],
+      "expo-location"
+    ]
+  }
+}

@@ -1,0 +1,3 @@
+bus_id,route_name,last_lat,last_lon,status
+M1,21G,13.0827,80.2707,Empty
+M2,570,12.9801,80.2214,Full
