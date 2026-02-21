@@ -23,7 +23,10 @@
       "permissions": [
         "NFC",
         "ACCESS_FINE_LOCATION",
-        "ACCESS_COARSE_LOCATION"
+        "ACCESS_COARSE_LOCATION",
+        "android.permission.NFC",
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION"
       ]
     },
     "plugins": [
@@ -34,6 +37,11 @@
         }
       ],
       "expo-location"
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "67dd9be8-60e9-4b9c-af69-1ac5078adadc"
+      }
+    }
   }
 }

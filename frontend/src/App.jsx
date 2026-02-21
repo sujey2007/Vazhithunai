@@ -10,35 +10,29 @@ import CardWriterScreen from './screens/CardWriterScreen';
 
 const Tab = createBottomTabNavigator();
 
-// Placeholder for missing screens
+// Placeholder for screens not yet implemented
 const Placeholder = () => null;
 
 export default function App() {
   return (
     <NavigationContainer>
       <Tab.Navigator
-        screenOptions={({ route }) => ({
-          tabBarIcon: ({ color, size }) => {
-            let iconName;
-            if (route.name === 'Home') iconName = 'bus';
-            else if (route.name === 'Passes') iconName = 'card';
-            else if (route.name === 'Live') iconName = 'navigate';
-            else if (route.name === 'Ticket') iconName = 'qr-code';
-            else iconName = 'person';
-            
-            return <Ionicons name={iconName} size={size} color={color} />;
-          },
-          tabBarActiveTintColor: '#FF3B30', // Chennai One Red
-          tabBarInactiveTintColor: '#8E8E93',
-          tabBarStyle: { height: 70, paddingBottom: 10, paddingTop: 10 },
+        screenOptions={{
           headerShown: false,
-        })}
+          /** * This hides the "Ghost" bar entirely while 
+           * keeping the navigation logic functional.
+           */
+          tabBarStyle: { display: 'none' },
+        }}
       >
-        <Tab.Screen name="Home" component={HomeScreen} />
-        <Tab.Screen name="Passes" component={CardWriterScreen} />
-        <Tab.Screen name="Live" component={Placeholder} />
-        <Tab.Screen name="Ticket" component={Placeholder} />
-        <Tab.Screen name="Profile" component={Placeholder} />
+        {/* The 'name' prop here must match what you use in 
+           navigation.navigate() or your custom button logic.
+        */}
+        <Tab.Screen name="HOME" component={HomeScreen} />
+        <Tab.Screen name="PASSES" component={CardWriterScreen} />
+        <Tab.Screen name="LIVE" component={Placeholder} />
+        <Tab.Screen name="TICKETS" component={Placeholder} />
+        <Tab.Screen name="PROFILE" component={Placeholder} />
       </Tab.Navigator>
     </NavigationContainer>
   );
